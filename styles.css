@@ -768,6 +768,37 @@ ul {
     gap: 60px;
 }
 
+.contact-content.contact-centered {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-centered .contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-centered .contact-items {
+    justify-content: center;
+}
+
+.contact-centered .contact-item {
+    justify-content: center;
+}
+
+.contact-centered .contact-social {
+    justify-content: center;
+}
+
+.contact-centered .contact-items {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
 .contact-info h3 {
     font-size: 1.8rem;
     margin-bottom: 20px;
