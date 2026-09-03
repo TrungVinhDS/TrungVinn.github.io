@@ -648,12 +648,12 @@ ul {
 /* ===== Projects Section ===== */
 .projects {
     padding: 100px 0;
-    background: #f1f5f9;
+    background: var(--darker-color);
 }
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
     gap: 30px;
 }
 
@@ -980,6 +980,84 @@ ul {
 }
 
 /* ===== Responsive ===== */
+/* ===== Experience / Education Section Wrappers ===== */
+.experience {
+    padding: 100px 0;
+    background: #f1f5f9;
+}
+
+.education {
+    padding: 100px 0;
+    background: #f1f5f9;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* ===== Bullet Lists (experience + projects) ===== */
+.experience-list,
+.project-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.experience-list li,
+.project-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 12px;
+    color: #6c757d;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.experience-list li::before,
+.project-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--gradient-1);
+}
+
+.experience-list li:last-child,
+.project-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* ===== Project Card Header ===== */
+.project-head {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.project-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 14px;
+    background: var(--gradient-1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+.project-head h3 {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
 @media (max-width: 1024px) {
     .hero-container {
         grid-template-columns: 1fr;
@@ -1120,5 +1198,33 @@ ul {
     
     .about-info {
         grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Responsive: Experience / Education / Nav ===== */
+@media (max-width: 1024px) {
+    .nav-menu {
+        gap: 25px;
+        font-size: 0.95rem;
+    }
+
+    .experience-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        gap: 30px;
+        font-size: 1rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-head h3 {
+        font-size: 1.1rem;
     }
 }

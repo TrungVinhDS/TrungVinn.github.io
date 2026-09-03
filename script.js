@@ -51,7 +51,7 @@ window.addEventListener('scroll', () => {
 
 // ===== Typing Effect =====
 const typingText = document.querySelector('.typing-text');
-const words = ['Data Scientist', 'AI Engineer', 'Quant Enthusiast', 'ML Developer'];
+const words = ['Data & AI Engineer', 'LLM Systems Engineer', 'Data Pipeline Builder', 'RAG & Agent Developer'];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
@@ -151,31 +151,33 @@ projectCards.forEach((card, index) => {
     observer.observe(card);
 });
 
-// ===== Contact Form =====
+// ===== Contact Form (only wired up if a form exists on the page) =====
 const contactForm = document.getElementById('contactForm');
 
-contactForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    
-    // Get form data
-    const formData = new FormData(contactForm);
-    const name = formData.get('name');
-    const email = formData.get('email');
-    const subject = formData.get('subject');
-    const message = formData.get('message');
-    
-    // Create mailto link
-    const mailtoLink = `mailto:lntrungvinhds@gmail.com?subject=${encodeURIComponent(subject || 'Contact from Portfolio')}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
-    
-    // Open email client
-    window.location.href = mailtoLink;
-    
-    // Show success message
-    alert('Thank you for reaching out! Your email client will open to send the message.');
-    
-    // Reset form
-    contactForm.reset();
-});
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        // Get form data
+        const formData = new FormData(contactForm);
+        const name = formData.get('name');
+        const email = formData.get('email');
+        const subject = formData.get('subject');
+        const message = formData.get('message');
+
+        // Create mailto link
+        const mailtoLink = `mailto:lntrungvinhds@gmail.com?subject=${encodeURIComponent(subject || 'Contact from Portfolio')}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
+
+        // Open email client
+        window.location.href = mailtoLink;
+
+        // Show success message
+        alert('Thank you for reaching out! Your email client will open to send the message.');
+
+        // Reset form
+        contactForm.reset();
+    });
+}
 
 // ===== Scroll Reveal Animation =====
 function reveal() {
