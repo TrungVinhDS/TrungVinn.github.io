@@ -3,443 +3,728 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Le Nguyen Trung Vinh - Data & AI Engineer with 2 years of experience in on-prem LLM deployment, document intelligence, and real-time data pipelines.">
-    <title>Le Nguyen Trung Vinh | Data & AI Engineer</title>
+    <meta name="description" content="Le Nguyen Trung Vinh — Data & AI Engineer with 2 years of experience, specializing in multi-agent AI development, RAG and LLM document automation.">
+    <meta property="og:title" content="Le Nguyen Trung Vinh — Data & AI Engineer">
+    <meta property="og:description" content="Multi-agent AI development, RAG & SQL agents, LLM document automation and on-prem LLMs.">
+    <meta property="og:type" content="website">
+    <title>Le Nguyen Trung Vinh — Data &amp; AI Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F4C81'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='14'%3ETV%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            const saved = localStorage.getItem('theme');
+            if (saved === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">Trung<span>Vinh</span></a>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+    <!-- Top Navigation -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Le Nguyen Trung Vinh Home">
+                <span class="brand-mark">TV</span>
+                <span class="brand-name">Trung Vinh</span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Primary Navigation">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle dark/light mode">
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="CV%20-%20Le%20Nguyen%20Trung%20Vinh.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline header-cv">
+                    <span>Resume</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                </a>
+                <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+                    <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="17" x2="20" y2="17"></line>
+                    </svg>
+                    <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                    </svg>
+                </button>
             </div>
         </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <span class="greeting">Hello, I'm</span>
-                <h1 class="hero-title">Le Nguyen Trung Vinh</h1>
-                <p class="hero-subtitle">
-                    <span class="typing-text"></span>
-                </p>
-                <p class="hero-description">
-                    Data &amp; AI Engineer with 2 years of experience in on-prem LLM deployment,
-                    document intelligence, and real-time data pipelines.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#experience" class="btn btn-primary">View Experience</a>
-                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
-                </div>
-                <div class="social-links">
-                    <a href="https://github.com/TrungVinn" target="_blank" class="social-link">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/trung-v%C4%A9nh-0a7373291/" target="_blank" class="social-link">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="mailto:lntrungvinhds@gmail.com" class="social-link">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="image-wrapper">
-                    <div class="floating-shapes">
-                        <div class="shape shape-1"></div>
-                        <div class="shape shape-2"></div>
-                        <div class="shape shape-3"></div>
-                    </div>
-                    <div class="profile-placeholder">
-                        <img src="IMG_5292[1].jpg" alt="Trung Vinh">
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <span>Scroll Down</span>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <div class="about-img-wrapper">
-                        <div class="about-placeholder">
-                            <img src="IMG_5292[1].jpg" alt="Trung Vinh">
-                        </div>
-                    </div>
-                </div>
-                <div class="about-text">
-                    <h3>Who I Am</h3>
-                    <p>
-                        I'm a Data &amp; AI Engineer with 2 years of experience building systems that turn
-                        messy documents and live market data into something usable: on-prem LLM deployment,
-                        document intelligence, and real-time data pipelines.
-                    </p>
-                    <p>
-                        <strong>What I do:</strong> I design multi-format ingestion and ETL pipelines, serve
-                        quantized open-weight LLMs in-house with Ollama and llama.cpp, and build RAG and agent
-                        systems over technical documents and structured databases &mdash; keeping sensitive
-                        data on the company's own infrastructure.
-                    </p>
-                    <div class="about-info">
-                        <div class="info-item">
-                            <span class="info-title">Name:</span>
-                            <span class="info-value">Le Nguyen Trung Vinh</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">Email:</span>
-                            <span class="info-value">lntrungvinhds@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">Phone:</span>
-                            <span class="info-value">0786885375</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">Location:</span>
-                            <span class="info-value">Ho Chi Minh City, Vietnam</span>
-                        </div>
-                    </div>
-                    <a href="Le%20Nguyen%20Trung%20Vinh%20-%20AI%20Engineer.pdf" download class="btn btn-primary">
-                        Download CV <i class="fas fa-download"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-content">
-                <div class="skills-category">
-                    <h3><i class="fas fa-code"></i> Programming</h3>
-                    <div class="skills-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">Go</span>
-                        <span class="skill-tag">Rust</span>
-                        <span class="skill-tag">TypeScript</span>
-                    </div>
-                </div>
-                <div class="skills-category">
-                    <h3><i class="fas fa-diagram-project"></i> Data Engineering</h3>
-                    <div class="skills-tags">
-                        <span class="skill-tag">ETL / ELT</span>
-                        <span class="skill-tag">Data Pipelines</span>
-                        <span class="skill-tag">Stream Processing</span>
-                        <span class="skill-tag">API Integration</span>
-                        <span class="skill-tag">Web Scraping</span>
-                    </div>
-                </div>
-                <div class="skills-category">
-                    <h3><i class="fas fa-brain"></i> ML &amp; AI</h3>
-                    <div class="skills-tags">
-                        <span class="skill-tag">PyTorch</span>
-                        <span class="skill-tag">TensorFlow</span>
-                        <span class="skill-tag">Scikit-learn</span>
-                        <span class="skill-tag">LangChain</span>
-                        <span class="skill-tag">LangGraph</span>
-                        <span class="skill-tag">RAG</span>
-                        <span class="skill-tag">Ollama / llama.cpp</span>
-                        <span class="skill-tag">GGUF Quantization</span>
-                    </div>
-                </div>
-                <div class="skills-category">
-                    <h3><i class="fas fa-database"></i> Databases</h3>
-                    <div class="skills-tags">
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">ClickHouse</span>
-                        <span class="skill-tag">Redis</span>
-                        <span class="skill-tag">Chroma</span>
-                        <span class="skill-tag">Qdrant</span>
-                        <span class="skill-tag">Supabase</span>
-                    </div>
-                </div>
-                <div class="skills-category">
-                    <h3><i class="fas fa-tools"></i> Tools &amp; Systems</h3>
-                    <div class="skills-tags">
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Airflow</span>
-                        <span class="skill-tag">Spark</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Experience</h2>
-            <div class="experience-grid">
-                <div class="experience-card">
-                    <div class="experience-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <div class="experience-content">
-                        <div class="experience-header">
-                            <h3>AI Engineer</h3>
-                            <span class="experience-date">2026</span>
-                        </div>
-                        <h4 class="experience-company"><i class="fas fa-building"></i> Innova</h4>
-                        <ul class="experience-list">
-                            <li>
-                                Engineered an AI document processing pipeline ingesting OEM documents
-                                (Excel, Word, PDF, including flowcharts and embedded images) into a normalized
-                                schema, running field extraction on a quantized open-weight LLM served on-prem
-                                at ~90&ndash;95% accuracy, with human review on low-confidence cases.
-                            </li>
-                            <li>
-                                Built an automotive data scraping pipeline collecting DTC (Diagnostic Trouble
-                                Codes) and OBD2 data from manufacturer websites and automotive forums,
-                                transforming fault-code and sensor data into structured insights used to analyze
-                                user issues and guide product improvements.
-                            </li>
-                            <li>
-                                Deployed and optimized open-weight LLMs (7B&ndash;14B) on-prem with
-                                Ollama/llama.cpp, applying GGUF quantization to keep OEM data in-house and
-                                reduce inference cost.
-                            </li>
-                        </ul>
-                        <div class="experience-tags">
-                            <span>On-prem LLM</span>
-                            <span>Document Intelligence</span>
-                            <span>Ollama</span>
-                            <span>llama.cpp</span>
-                            <span>Web Scraping</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="experience-card">
-                    <div class="experience-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <div class="experience-content">
-                        <div class="experience-header">
-                            <h3>Data / AI Engineer</h3>
-                            <span class="experience-date">2025 &ndash; 2026</span>
-                        </div>
-                        <h4 class="experience-company"><i class="fas fa-building"></i> Fin20</h4>
-                        <ul class="experience-list">
-                            <li>
-                                Developed forecasting models for stock and cryptocurrency time-series data,
-                                combining market, technical, and temporal features with walk-forward validation
-                                to assess predictive performance.
-                            </li>
-                            <li>
-                                Built real-time streaming pipelines (WebSocket, RPC) for low-latency market data
-                                ingestion, analysis, and automated decision-making.
-                            </li>
-                        </ul>
-                        <div class="experience-tags">
-                            <span>Time-Series Forecasting</span>
-                            <span>WebSocket</span>
-                            <span>RPC</span>
-                            <span>Streaming Pipelines</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Selected Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-content">
-                        <div class="project-head">
-                            <span class="project-icon"><i class="fas fa-file-lines"></i></span>
-                            <h3>AI Data Processor</h3>
-                        </div>
-                        <ul class="project-list">
-                            <li>
-                                Engineered a multi-format ingestion pipeline (Excel, Word, PDF, including
-                                flowcharts and embedded images), mapping hundreds of OEM documents into a
-                                normalized schema with a dedicated path per format.
-                            </li>
-                            <li>
-                                Ran field extraction on a quantized open-weight LLM served on-prem, reaching
-                                ~90&ndash;95% accuracy and routing low-confidence cases to human review while
-                                keeping OEM data in-house.
-                            </li>
-                        </ul>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>Local LLM</span>
-                            <span>Quantization</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-content">
-                        <div class="project-head">
-                            <span class="project-icon"><i class="fas fa-car"></i></span>
-                            <h3>Automotive RAG &amp; SQL Agent</h3>
-                        </div>
-                        <ul class="project-list">
-                            <li>
-                                Developed a dual-mode automotive assistant combining RAG over PDF and
-                                engineering SPEC documents with an agent for querying structured vehicle data
-                                in PostgreSQL.
-                            </li>
-                            <li>
-                                Orchestrated with LangGraph and a locally hosted Qwen 35B model via Ollama,
-                                enabling engineers to enter a YMME and issue to retrieve relevant data without
-                                manually filtering multiple Excel files or using VLOOKUP.
-                            </li>
-                        </ul>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>LangGraph</span>
-                            <span>Qwen 35B</span>
-                            <span>Ollama</span>
-                            <span>PostgreSQL</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="view-more">
-                <a href="https://github.com/TrungVinn?tab=repositories" target="_blank" class="btn btn-primary">
-                    View Projects on GitHub <i class="fab fa-github"></i>
+        <!-- Mobile Drawer -->
+        <div class="mobile-nav" id="mobileNav" hidden>
+            <div class="container mobile-nav-inner">
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#experience" class="mobile-nav-link">Experience</a>
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#skills" class="mobile-nav-link">Skills</a>
+                <a href="#education" class="mobile-nav-link">Education</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <a href="CV%20-%20Le%20Nguyen%20Trung%20Vinh.pdf" download class="btn btn-primary mobile-cv">
+                    Download CV (PDF)
                 </a>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- Education Section -->
-    <section id="education" class="education">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-grid">
-                <div class="experience-card">
-                    <div class="experience-icon">
-                        <i class="fas fa-graduation-cap"></i>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="overview">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Data &amp; AI Engineer</span>
+                        <span class="pill-sep">/</span>
+                        <span>Ho Chi Minh City</span>
                     </div>
-                    <div class="experience-content">
-                        <div class="experience-header">
-                            <h3>Bachelor in Data Science</h3>
-                            <span class="experience-date">2021 &ndash; 2025</span>
-                        </div>
-                        <h4 class="experience-company">
-                            <i class="fas fa-university"></i> Industrial University of Ho Chi Minh City
-                        </h4>
+
+                    <h1 class="hero-name">Le Nguyen Trung Vinh</h1>
+
+                    <p class="hero-lead">
+                        Building <strong>multi-agent AI workflows</strong>, <strong>RAG systems</strong>, and <strong>LLM document automation</strong>.
+                    </p>
+
+                    <p class="hero-summary">
+                        Data &amp; AI Engineer with 2 years of experience across automotive diagnostics, quant trading and computer vision — running a multi-agent development workflow (Claude Code + Codex), turning OEM documents into structured data with on-prem LLMs, and building RAG + SQL assistants engineers use every day.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="CV%20-%20Le%20Nguyen%20Trung%20Vinh.pdf" download class="btn btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">Selected Projects</a>
+                        <button type="button" class="btn btn-ghost copy-email-btn" data-email="lntrungvinhds@gmail.com">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                            <span class="copy-label">Copy Email</span>
+                        </button>
+                    </div>
+
+                    <div class="hero-links">
+                        <a href="https://github.com/TrungVinn" target="_blank" rel="noopener" class="meta-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+                            </svg>
+                            <span>github.com/TrungVinn</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/trung-v%C4%A9nh-0a7373291/" target="_blank" rel="noopener" class="meta-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:lntrungvinhds@gmail.com" class="meta-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <span>lntrungvinhds@gmail.com</span>
+                        </a>
                     </div>
                 </div>
 
-                <div class="experience-card">
-                    <div class="experience-icon">
-                        <i class="fas fa-certificate"></i>
+                <!-- Right Column: Editorial Profile Dossier Card -->
+                <aside class="profile-card" aria-label="Engineer Snapshot">
+                    <div class="portrait-frame">
+                        <img src="IMG_5292[1].jpg" alt="Portrait of Le Nguyen Trung Vinh" width="420" height="480" loading="eager">
                     </div>
-                    <div class="experience-content">
-                        <div class="experience-header">
-                            <h3>Certifications</h3>
+                    <div class="dossier-meta">
+                        <div class="dossier-row">
+                            <span class="dossier-key">Current Role</span>
+                            <span class="dossier-val">AI Engineer @ Innova</span>
                         </div>
-                        <ul class="experience-list">
-                            <li>TOEIC 650/990 &mdash; 2026</li>
-                            <li>WorldQuant Challenge &mdash; Gold Certificate, 2024</li>
+                        <div class="dossier-row">
+                            <span class="dossier-key">Core Focus</span>
+                            <span class="dossier-val">Multi-Agent AI · RAG · LLM Automation</span>
+                        </div>
+                        <div class="dossier-row">
+                            <span class="dossier-key">Degree</span>
+                            <span class="dossier-val">Engineer in Data Science · IUH</span>
+                        </div>
+                        <div class="dossier-row">
+                            <span class="dossier-key">Based In</span>
+                            <span class="dossier-val">Ho Chi Minh City, VN</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Impact & Snapshot Strip -->
+            <div class="container">
+                <div class="metrics-strip reveal">
+                    <div class="metric-item">
+                        <span class="metric-value">&gt;95%</span>
+                        <span class="metric-label">Field extraction accuracy on OEM docs, per the company's validation tool</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">89–100%</span>
+                        <span class="metric-label">Flowchart arrows linked correctly on blind tests</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">7B – 35B</span>
+                        <span class="metric-label">Open-weight GGUF LLMs served on-prem (LM Studio / Ollama)</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">Gold</span>
+                        <span class="metric-label">WorldQuant Challenge (2024) · TOEIC 650/990 (2026)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container about-grid">
+                <div class="section-head reveal">
+                    <span class="section-index">00 / About</span>
+                    <h2 class="section-title">The Road So Far</h2>
+                </div>
+                <div class="about-body reveal">
+                    <p>I studied Data Science at the Industrial University of Ho Chi Minh City (2021 – 2025) and started out teaching part-time as a lecturer at <strong>TEKY Academy</strong>. At <strong>CVEDIX AI</strong> I trained YOLO detection models and shipped them fast with quantization, pruning, ONNX and TensorRT.</p>
+                    <p>A Gold Certificate in the WorldQuant Challenge (2024) pulled me toward markets. As a Quantitative Developer at <strong>THE20</strong> I designed and ran systematic trading strategies across crypto and prediction markets: regime-detection models, live bots on Binance, Bitget and OKX, and a research process where every strategy had to survive backtests with fees and slippage, then paper trading, before it touched real capital.</p>
+                    <p>At <strong>Innova Electronics</strong> I moved to automotive AI. I build and maintain the diagnostic database behind the R&amp;D team — converting data from many vehicle makes and formats, validating it with SQL — and use LLMs to extract DTC data from OEM documents and answer questions over the database.</p>
+                    <p>Across every role the common thread is the same: measurable results checked against a real validation step, not demos. I build most of my tools with a multi-agent workflow (Claude Code + Codex) where independent agents review the work before I accept it.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">01 / Experience</span>
+                    <h2 class="section-title">Work History</h2>
+                    <p class="section-desc">Designing practical AI and data systems that keep sensitive domain data in-house and turn unstructured or streaming sources into reliable decisions.</p>
+                </div>
+
+                <div class="experience-list">
+                    <!-- Innova -->
+                    <article class="exp-item reveal">
+                        <div class="exp-meta">
+                            <span class="exp-period">Jun 2026 – Present</span>
+                            <h3 class="exp-company">Innova Electronics Corp.</h3>
+                            <span class="exp-domain">Automotive Diagnostics · Full-time · On-site, Ho Chi Minh City</span>
+                        </div>
+                        <div class="exp-body">
+                            <div class="exp-role-row">
+                                <h4 class="exp-role">AI Engineer</h4>
+                                <span class="badge badge-accent">Current</span>
+                            </div>
+                            <p class="exp-summary">Build and maintain the automotive diagnostic database that supports the Automotive R&amp;D team.</p>
+                            <ul class="detail-list">
+                                <li>
+                                    <strong>Diagnostic Data Conversion:</strong> Convert raw diagnostic data from many vehicle makes (Excel, Access, XML, PDF, Word, HTML, PDX, CSV, SQL) into a unified internal database format.
+                                </li>
+                                <li>
+                                    <strong>Python Automation:</strong> Develop tools to extract, clean, convert and validate diagnostic data, cutting manual work.
+                                </li>
+                                <li>
+                                    <strong>SQL Validation &amp; Coverage:</strong> Validate imports for accuracy, completeness and consistency; compare database versions to find missing, duplicate and abnormal records; map vehicle coverage by Make, Model, Year, System and Function.
+                                </li>
+                                <li>
+                                    <strong>Special Function Data:</strong> Deliver special function support data for BMW, Honda, Mazda and other makes.
+                                </li>
+                                <li>
+                                    <strong>LLM Document Pipeline:</strong> Extract DTC and flowchart data from OEM documents (Excel, Word, PDF — including flowcharts and embedded images) into company templates, with QC flags for human review and <strong>&gt;95% accuracy</strong> per the company's validation tool.
+                                </li>
+                                <li>
+                                    <strong>Web Crawling:</strong> Collect product reviews, DTC and VIN decode data (Requests, Selenium, Playwright, APIs) from manufacturer sites, forums, NHTSA, CarComplaints, YouTube, AutoZone/O'Reilly and Amazon, feeding Streamlit dashboards R&amp;D uses to track issue counts and top issue types.
+                                </li>
+                                <li>
+                                    <strong>Internal AI Agent:</strong> Built a RAG + SQL assistant for DTC lookup and database Q&amp;A, now used by the internal team (see <a href="#projects">Projects</a>).
+                                </li>
+                                <li>
+                                    <strong>On-Prem LLMs &amp; Multi-Agent Workflow:</strong> Deployed open-weight GGUF LLMs (7B–35B) with <code>LM Studio</code> and <code>Ollama</code> behind OpenAI-compatible endpoints so OEM data stays in-house; designed and run the <code>Claude Code</code> + <code>Codex</code> workflow used to build the team's AI tools.
+                                </li>
+                                <li>
+                                    <strong>Collaboration:</strong> Work with automotive, software, database and AI engineers; write conversion logic, test procedures and handover documents.
+                                </li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="tag">Python</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Data Validation</span>
+                                <span class="tag">Web Crawling</span>
+                                <span class="tag">LLM Pipelines</span>
+                                <span class="tag">RAG</span>
+                                <span class="tag">Claude Code</span>
+                                <span class="tag">Ollama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- THE20 -->
+                    <article class="exp-item reveal">
+                        <div class="exp-meta">
+                            <span class="exp-period">Oct 2025 – Apr 2026</span>
+                            <h3 class="exp-company">THE20</h3>
+                            <span class="exp-domain">Crypto &amp; Prediction Markets</span>
+                        </div>
+                        <div class="exp-body">
+                            <div class="exp-role-row">
+                                <h4 class="exp-role">Quantitative Developer</h4>
+                            </div>
+                            <p class="exp-summary">Designed and deployed systematic trading strategies across crypto and prediction markets, built in Python, Go, Rust and TypeScript.</p>
+                            <ul class="detail-list">
+                                <li>
+                                    <strong>Event-Driven Pipelines:</strong> Developed low-latency pipelines over <code>WebSocket</code> and <code>RPC</code> for real-time market and on-chain data; integrated exchange APIs and blockchain infrastructure, optimizing concurrency and execution flow.
+                                </li>
+                                <li>
+                                    <strong>Regime Detection:</strong> Built models (<code>HMM</code>, <code>K-Means</code>, <code>Random Forest</code>) classifying high/low-volatility states in stock and crypto data from market, technical and temporal features, with <strong>walk-forward validation</strong>; the bots use the regime to switch strategies on or off.
+                                </li>
+                                <li>
+                                    <strong>Live Trading Bots in Go:</strong> Built and ran cross-chain arbitrage on price gaps for the same asset, plus pairs/z-score spread, mean-reversion and market-making strategies on Binance, Bitget and OKX via real-time <code>WebSocket</code>/<code>RPC</code> streams.
+                                </li>
+                                <li>
+                                    <strong>Gated Research Process:</strong> Each strategy started as a testable hypothesis and had to pass backtests with simulated fees and slippage, then paper trading, before it received real capital.
+                                </li>
+                                <li>
+                                    <strong>Data &amp; Monitoring Layer:</strong> Tick and order-book data in <code>Redis</code>, live PnL tracking and Telegram alerts for the running bots.
+                                </li>
+                                <li>
+                                    <strong>Agent-Assisted Research:</strong> Used LLM coding agents to speed up strategy research — drafting backtest code, running experiments and iterating on results.
+                                </li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="tag">Regime Detection</span>
+                                <span class="tag">Walk-Forward Backtesting</span>
+                                <span class="tag">Statistical Arbitrage</span>
+                                <span class="tag">Market Making</span>
+                                <span class="tag">Go</span>
+                                <span class="tag">Rust</span>
+                                <span class="tag">Redis</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CVEDIX AI -->
+                    <article class="exp-item reveal">
+                        <div class="exp-meta">
+                            <span class="exp-period">Jul 2025 – Sep 2025</span>
+                            <h3 class="exp-company">CVEDIX AI</h3>
+                            <span class="exp-domain">Computer Vision</span>
+                        </div>
+                        <div class="exp-body">
+                            <div class="exp-role-row">
+                                <h4 class="exp-role">AI Engineer Intern</h4>
+                            </div>
+                            <ul class="detail-list">
+                                <li>
+                                    <strong>Image Data Pipelines:</strong> Built pipelines for collecting, cleaning and preprocessing large-scale image datasets, and transformed training data to improve dataset quality and model performance.
+                                </li>
+                                <li>
+                                    <strong>Object Detection:</strong> Trained and fine-tuned <code>YOLO</code>-based object detection models for computer vision applications.
+                                </li>
+                                <li>
+                                    <strong>Model Optimization:</strong> Applied quantization and pruning to reduce model size and speed up inference; converted models to <code>ONNX</code> and deployed with <code>TensorRT</code> (.engine) for high-performance inference.
+                                </li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="tag">YOLO</span>
+                                <span class="tag">PyTorch</span>
+                                <span class="tag">ONNX</span>
+                                <span class="tag">TensorRT</span>
+                                <span class="tag">Quantization</span>
+                                <span class="tag">Pruning</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- TEKY -->
+                    <article class="exp-item reveal">
+                        <div class="exp-meta">
+                            <span class="exp-period">Nov 2024 – May 2025</span>
+                            <h3 class="exp-company">TEKY Academy</h3>
+                            <span class="exp-domain">Part-time · On-site</span>
+                        </div>
+                        <div class="exp-body">
+                            <div class="exp-role-row">
+                                <h4 class="exp-role">Lecturer</h4>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Projects Section -->
+        <section class="section section-alt" id="projects">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">02 / Selected Projects</span>
+                    <h2 class="section-title">Featured Systems</h2>
+                    <p class="section-desc">Multi-agent orchestration, on-prem LLM extraction, and hybrid RAG + SQL retrieval — each now used by the team.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Multi-Agent Development Workflow -->
+                    <article class="project-card project-card-wide reveal">
+                        <div class="project-top">
+                            <span class="project-num">PROJECT 01</span>
+                            <span class="project-badge">Agent Orchestration</span>
+                        </div>
+                        <h3 class="project-title">Multi-Agent Development Workflow</h3>
+                        <p class="project-subtitle">One engineer running many coding agents in parallel, with review gates that catch mistakes before work is accepted.</p>
+
+                        <div class="arch-diagram" aria-label="Multi-Agent Development Workflow Architecture">
+                            <div class="arch-step">
+                                <span class="arch-label">Plan</span>
+                                <span class="arch-node arch-node-accent">Lead Agent<small>Scoped tasks + acceptance gates</small></span>
+                            </div>
+                            <span class="arch-arrow" aria-hidden="true">→</span>
+                            <div class="arch-step">
+                                <span class="arch-label">Build</span>
+                                <span class="arch-node">Parallel Workers<small>Cheaper models</small></span>
+                            </div>
+                            <span class="arch-arrow" aria-hidden="true">→</span>
+                            <div class="arch-step">
+                                <span class="arch-label">Verify</span>
+                                <span class="arch-node">Review + Codex Audit<small>PASS / FAIL · Stop hook</small></span>
+                            </div>
+                        </div>
+
+                        <ul class="detail-list project-bullets">
+                            <li>A lead agent dispatches scoped tasks with acceptance gates to parallel workers on cheaper models; independent agents review PASS/FAIL, Codex audits read-only, a monitor flags stalled agents and a stop hook blocks unverified "done" claims.</li>
+                            <li><strong>Result:</strong> one engineer runs many agents in parallel at lower model cost, and agent mistakes (wrong numbers, premature "done" claims) are caught in review before work is accepted.</li>
                         </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content contact-centered">
-                <div class="contact-info">
-                    <h3>Let's Connect!</h3>
-                    <p>If you have any questions or want to collaborate, don't hesitate to contact me.</p>
-                    <div class="contact-items">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>lntrungvinhds@gmail.com</p>
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">Claude Code</span>
+                                <span class="tag">Codex</span>
+                                <span class="tag">Subagents</span>
+                                <span class="tag">Hooks</span>
+                                <span class="tag">Skills</span>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>0786885375</p>
+                    </article>
+
+                    <!-- Project 2: AI Data Processor -->
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-num">PROJECT 02</span>
+                            <span class="project-badge">100% On-Prem</span>
+                        </div>
+                        <h3 class="project-title">AI Data Processor</h3>
+                        <p class="project-subtitle">OEM flowchart &amp; DTC extraction into structured, reviewable drafts.</p>
+
+                        <!-- Minimal Architecture Flow -->
+                        <div class="arch-diagram" aria-label="AI Data Processor Architecture">
+                            <div class="arch-step">
+                                <span class="arch-label">Input</span>
+                                <span class="arch-node">Excel · Visio-PDF<small>Mazda · Honda flowcharts &amp; DTCs</small></span>
+                            </div>
+                            <span class="arch-arrow" aria-hidden="true">→</span>
+                            <div class="arch-step">
+                                <span class="arch-label">Extract</span>
+                                <span class="arch-node arch-node-accent">Python + Local LLM<small>Validation · fallback retry</small></span>
+                            </div>
+                            <span class="arch-arrow" aria-hidden="true">→</span>
+                            <div class="arch-step">
+                                <span class="arch-label">Output</span>
+                                <span class="arch-node">Graphs + YMME Rows<small>&gt;95% accuracy</small></span>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Ho Chi Minh City, Vietnam</p>
+
+                        <ul class="detail-list project-bullets">
+                            <li>Python extractors turn Excel-shape (Mazda) and Visio-PDF (Honda) flowcharts into graphs and Honda DTC PDFs into 37-column YMME rows; a local LLM fills only the descriptive fields, with validation and fallback-model retry.</li>
+                            <li><strong>Result:</strong> <strong>&gt;95% accuracy</strong> on the company's validation tool, 89–100% of flowchart arrows linked correctly on blind tests, and engineers now review drafts instead of building specs by hand.</li>
+                        </ul>
+
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">Python</span>
+                                <span class="tag">LM Studio</span>
+                                <span class="tag">Ollama</span>
+                                <span class="tag">openpyxl</span>
+                                <span class="tag">pdfplumber</span>
                             </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Internal RAG Chatbot & SQL Agent -->
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-num">PROJECT 03</span>
+                            <span class="project-badge">In Use Internally</span>
+                        </div>
+                        <h3 class="project-title">Internal RAG Chatbot &amp; SQL Agent</h3>
+                        <p class="project-subtitle">Dual-mode assistant: document RAG with a knowledge graph plus an agent over structured vehicle data.</p>
+
+                        <!-- Minimal Architecture Flow -->
+                        <div class="arch-diagram" aria-label="Automotive RAG and SQL Agent Architecture">
+                            <div class="arch-step">
+                                <span class="arch-label">Query</span>
+                                <span class="arch-node">YMME + Issue<small>Engineer Prompt</small></span>
+                            </div>
+                            <span class="arch-arrow" aria-hidden="true">→</span>
+                            <div class="arch-step">
+                                <span class="arch-label">Router</span>
+                                <span class="arch-node arch-node-accent">LangGraph<small>Company AI gateway</small></span>
+                            </div>
+                            <span class="arch-arrow" aria-hidden="true">→</span>
+                            <div class="arch-step">
+                                <span class="arch-label">Sources</span>
+                                <span class="arch-node">RAG + SQL<small>Qdrant · Neo4j · PostgreSQL</small></span>
+                            </div>
+                        </div>
+
+                        <ul class="detail-list project-bullets">
+                            <li>RAG over PDF and engineering SPEC documents (BGE-M3 + reranker, Neo4j knowledge graph) plus an agent that queries structured vehicle data in PostgreSQL, served via the company AI gateway.</li>
+                            <li><strong>Result:</strong> engineers get answers with clickable sources from one YMME + issue query instead of filtering multiple Excel files with VLOOKUP; now used by the internal team.</li>
+                        </ul>
+
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">React</span>
+                                <span class="tag">LangGraph</span>
+                                <span class="tag">Qdrant</span>
+                                <span class="tag">Neo4j</span>
+                                <span class="tag">BGE-M3</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="github-callout reveal">
+                    <div class="github-callout-text">
+                        <strong>Looking for code samples &amp; repositories?</strong>
+                        <span>Explore my public projects and experiments on GitHub.</span>
+                    </div>
+                    <a href="https://github.com/TrungVinn?tab=repositories" target="_blank" rel="noopener" class="btn btn-outline">
+                        <span>View GitHub Repositories</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">03 / Technical Stack</span>
+                    <h2 class="section-title">Skills &amp; Tooling</h2>
+                    <p class="section-desc">Core languages, AI frameworks, data storage engines, and infrastructure tools used in production.</p>
+                </div>
+
+                <div class="skills-bento">
+                    <div class="skill-card skill-card-wide reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-kicker">01</span>
+                            <h3>AI Agents</h3>
+                        </div>
+                        <div class="tag-row tag-row-lg">
+                            <span class="tag">Claude Code</span>
+                            <span class="tag">Codex</span>
+                            <span class="tag">Subagents</span>
+                            <span class="tag">Hooks</span>
+                            <span class="tag">Skills</span>
+                            <span class="tag">Memory</span>
+                            <span class="tag">Spec-driven Tasks</span>
+                            <span class="tag">Cross-agent Review</span>
                         </div>
                     </div>
-                    <div class="contact-social">
-                        <a href="https://github.com/TrungVinn" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/trung-v%C4%A9nh-0a7373291/" target="_blank"><i class="fab fa-linkedin"></i></a>
+
+                    <div class="skill-card skill-card-wide reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-kicker">02</span>
+                            <h3>LLM &amp; ML</h3>
+                        </div>
+                        <div class="tag-row tag-row-lg">
+                            <span class="tag">LangChain</span>
+                            <span class="tag">LangGraph</span>
+                            <span class="tag">RAG</span>
+                            <span class="tag">Structured Output</span>
+                            <span class="tag">LM Studio</span>
+                            <span class="tag">Ollama</span>
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">Scikit-learn</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-kicker">03</span>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="tag-row tag-row-lg">
+                            <span class="tag">Python</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Go</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Rust</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-kicker">04</span>
+                            <h3>Data &amp; Infra</h3>
+                        </div>
+                        <div class="tag-row tag-row-lg">
+                            <span class="tag">ETL / ELT</span>
+                            <span class="tag">Web Scraping</span>
+                            <span class="tag">Stream Processing</span>
+                            <span class="tag">Streamlit</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Airflow</span>
+                            <span class="tag">Spark</span>
+                            <span class="tag">Git</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-kicker">05</span>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="tag-row tag-row-lg">
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">ClickHouse</span>
+                            <span class="tag">Redis</span>
+                            <span class="tag">Neo4j</span>
+                            <span class="tag">Qdrant</span>
+                            <span class="tag">Chroma</span>
+                            <span class="tag">Supabase</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section class="section section-alt" id="education">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">04 / Education &amp; Credentials</span>
+                    <h2 class="section-title">Education &amp; Certifications</h2>
+                </div>
+
+                <div class="edu-grid">
+                    <article class="edu-card reveal">
+                        <div class="edu-top">
+                            <span class="edu-type">Engineering Degree</span>
+                            <span class="exp-period">2021 – 2025</span>
+                        </div>
+                        <h3 class="edu-title">Engineer's Degree in Data Science</h3>
+                        <p class="edu-org">Industrial University of Ho Chi Minh City (IUH)</p>
+                        <p class="edu-note">Focused on statistical modeling, machine learning, databases, and scalable data engineering foundations.</p>
+                    </article>
+
+                    <article class="edu-card reveal">
+                        <div class="edu-top">
+                            <span class="edu-type">Certifications &amp; Honors</span>
+                        </div>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <div>
+                                    <strong>WorldQuant Challenge — Gold Certificate</strong>
+                                    <span>Quantitative Alpha Research &amp; Modeling</span>
+                                </div>
+                                <span class="exp-period">2024</span>
+                            </li>
+                            <li class="cert-item">
+                                <div>
+                                    <strong>TOEIC 650 / 990</strong>
+                                    <span>English Proficiency for Technical Communication</span>
+                                </div>
+                                <span class="exp-period">2026</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-panel reveal">
+                    <div class="contact-copy">
+                        <span class="section-index">05 / Contact</span>
+                        <h2 class="section-title">Let's Build Something Useful</h2>
+                        <p class="contact-desc">
+                            Open to discussing Data &amp; AI Engineering roles, multi-agent AI workflows, RAG systems, and LLM document automation.
+                        </p>
+                        <div class="contact-cta">
+                            <a href="mailto:lntrungvinhds@gmail.com" class="btn btn-primary">Send an Email</a>
+                            <a href="CV%20-%20Le%20Nguyen%20Trung%20Vinh.pdf" download class="btn btn-secondary">Download Full CV</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-grid">
+                        <div class="contact-card">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:lntrungvinhds@gmail.com" class="contact-val">lntrungvinhds@gmail.com</a>
+                            <button type="button" class="inline-copy copy-email-btn" data-email="lntrungvinhds@gmail.com">
+                                <span class="copy-label">Copy address</span>
+                            </button>
+                        </div>
+                        <div class="contact-card">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:0786885375" class="contact-val">0786885375</a>
+                            <span class="contact-sub">Ho Chi Minh City, Vietnam</span>
+                        </div>
+                        <div class="contact-card">
+                            <span class="contact-label">GitHub</span>
+                            <a href="https://github.com/TrungVinn" target="_blank" rel="noopener" class="contact-val">github.com/TrungVinn</a>
+                            <span class="contact-sub">Source code &amp; repositories</span>
+                        </div>
+                        <div class="contact-card">
+                            <span class="contact-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/trung-v%C4%A9nh-0a7373291/" target="_blank" rel="noopener" class="contact-val">Le Nguyen Trung Vinh</a>
+                            <span class="contact-sub">Professional profile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <a href="#">Trung<span>Vinh</span></a>
-                </div>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#experience">Experience</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#education">Education</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-social">
-                    <a href="https://github.com/TrungVinn" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/trung-v%C4%A9nh-0a7373291/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Le Nguyen Trung Vinh. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">&copy; 2026 Le Nguyen Trung Vinh. Built cleanly with HTML, CSS &amp; JS.</p>
+            <div class="footer-links">
+                <a href="#overview">Top</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="https://github.com/TrungVinn" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/trung-v%C4%A9nh-0a7373291/" target="_blank" rel="noopener">LinkedIn</a>
             </div>
         </div>
     </footer>
